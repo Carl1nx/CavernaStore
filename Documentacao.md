@@ -77,11 +77,3 @@ Script de automação que processa todos os produtos registados no PostgreSQL e 
 * **Tratamento de Fallbacks:** Caso uma capa local seja removida, o atributo `onerror` do HTML redireciona para um elemento placeholder estilizado, mantendo a estabilidade visual da loja.
 
 ---
-
-## 7. Roteiro para Apresentação Escolar / Demonstração
-
-1. **Introdução:** Apresentar a proposta do CavernaStore (Loja temática de mangás).
-2. **PostgreSQL:** Demonstrar a estrutura das tabelas no pgAdmin / VS Code e destacar a povoação em massa efetuada.
-3. **Navegação Web:** Mostrar a vitrine em tema escuro, a resposta interativa da grelha de produtos e a sincronização das capas por ID.
-4. **Carrinho:** Demonstrar a adição de um produto e o contador dinâmico na navbar.
-5. **Considerações Finais:** Destacar a estabilidade do código, modularidade do CSS e automação através de scripts Python.
