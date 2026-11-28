@@ -1,5 +1,3 @@
-Abaixo está o **README.md** completo e atualizado refletindo a nova estrutura modular da **CavernaStore**, os caminhos de execução ajustados (`Config/`, `API/`, `swagger/`, `database/` e `db_config/`) e o acesso à documentação interativa do Swagger UI.
-
 ```markdown
 # CavernaStore
 
