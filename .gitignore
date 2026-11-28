@@ -19,3 +19,4 @@ Thumbs.db
 # Bancos de dados locais (caso uses SQLite para testes futuros)
 *.sqlite3
 *.db
+.vscode/

@@ -14,9 +14,9 @@
             <h1>Caverna<span>Store</span></h1>
         </div>
         <nav class="nav">
-            <a href="{{ url_for('home') }}">Home</a>
+            <a href="{{ url_for('main.home') }}">Home</a>
             <a href="#">Catálogo</a>
-            <a href="{{ url_for('carrinho') }}" class="cart-btn active">Carrinho <span>(1)</span></a>
+            <a href="{{ url_for('main.carrinho') }}" class="cart-btn active">Carrinho <span>(1)</span></a>
         </nav>
     </header>
 
@@ -27,7 +27,7 @@
         <div style="background-color: var(--card-bg); border: 1px solid var(--border-color); border-radius: 8px; padding: 2rem; text-align: center;">
             <p style="color: var(--text-muted); margin-bottom: 1.5rem;">Seu carrinho possui 1 item selecionado.</p>
             <p style="font-size: 1.2rem; color: var(--text-color); margin-bottom: 2rem;">Total: <strong>R$ 34,90</strong></p>
-            <a href="{{ url_for('home') }}" class="btn" style="max-width: 200px; margin: 0 auto;">Continuar Comprando</a>
+            <a href="{{ url_for('main.home') }}" class="btn" style="max-width: 200px; margin: 0 auto;">Continuar Comprando</a>
         </div>
     </main>
 

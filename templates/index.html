@@ -14,9 +14,9 @@
             <h1>Caverna<span>Store</span></h1>
         </div>
         <nav class="nav">
-            <a href="{{ url_for('home') }}" class="active">Home</a>
+            <a href="{{ url_for('main.home') }}" class="active">Home</a>
             <a href="#">Catálogo</a>
-            <a href="{{ url_for('carrinho') }}" class="cart-btn">Carrinho <span>({{ session.get('carrinho', []) | length }})</span></a>
+            <a href="{{ url_for('main.carrinho') }}" class="cart-btn">Carrinho <span>({{ session.get('carrinho', []) | length }})</span></a>
         </nav>
     </header>
 
@@ -53,7 +53,7 @@
                         <p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.75rem;">Stock: {{ produto.estoque }} unidades</p>
                         
                         <!-- Botão para adicionar ao carrinho usando a classe .btn do teu CSS -->
-                        <form action="{{ url_for('adicionar_carrinho', produto_id=produto.id) }}" method="POST">
+                        <form action="{{ url_for('main.adicionar_carrinho', produto_id=produto.id) }}" method="POST">
                             <button type="submit" class="btn" style="border: none; cursor: pointer; width: 100%;">Adicionar ao Carrinho</button>
                         </form>
                     </div>
